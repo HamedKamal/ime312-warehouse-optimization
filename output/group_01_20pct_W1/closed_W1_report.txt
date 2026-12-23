@@ -1,0 +1,35 @@
+SwiftParts - closed_W1 (USD per week)
+
+Summary
+         Item     Value
+         Case closed_W1
+       Status   Optimal
+   Total cost   26633.0
+   Fixed cost   16700.0
+Shipping cost    9933.0
+ Total demand     885.0
+
+Warehouses
+Warehouse Status  Capacity  Shipped  Utilization %
+       W1 Closed         0      0.0            N/A
+       W2 Closed       350      0.0           0.00
+       W3 Closed       460      0.0           0.00
+       W4   Open       390    390.0         100.00
+       W5   Open       410    410.0         100.00
+       W6   Open       370     85.0          22.97
+
+Shipping Plan
+From  To  Units  Unit USD  Cost USD
+  W4 C01  115.0      16.4    1886.0
+  W4 C02   45.0      22.9    1030.5
+  W4 C04   75.0       7.5     562.5
+  W4 C05  105.0       7.4     777.0
+  W4 C08   50.0      20.3    1015.0
+  W5 C06   95.0       3.9     370.5
+  W5 C07   50.0      19.6     980.0
+  W5 C08   15.0      18.6     279.0
+  W5 C09  110.0       4.2     462.0
+  W5 C10   55.0      14.6     803.0
+  W5 C11   85.0      16.1    1368.5
+  W6 C03   75.0       4.2     315.0
+  W6 C06   10.0       8.4      84.0
